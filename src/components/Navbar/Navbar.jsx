@@ -59,7 +59,18 @@ const Navbar = () => {
         </div>
       </div>
 
-
+      {/* this is navbar for small device  */}
+      <div
+        className={`${
+          isOpen ? "translate-x-0 " : "-translate-x-full"
+        } absolute z-20 w-3/4 md:w-1/2 transition-transform duration-300 ease-in-out bg-[#D8D2C2] h-[calc(100vh-48px)] rounded-e-sm lg:hidden`}
+      >
+        <ul
+          onClick={() => setOpen(!isOpen)}
+          className="flex flex-col gap-2  ps-5   "
+        >
+          {navLink}
+        </ul>
       </div>
     </div>
   );
