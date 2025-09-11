@@ -14,8 +14,10 @@ const Root = () => {
         <main className="min-h-[calc(100vh-250px)]">
           {/* this is for main contain */}
           <Outlet></Outlet>
-
+        </main>
       </div>
+      {/* this is for footer */}
+      <Footer></Footer>
     </div>
   );
 };
