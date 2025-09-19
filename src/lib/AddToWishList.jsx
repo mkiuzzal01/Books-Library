@@ -22,9 +22,17 @@ const AddToWishList = ({ book }) => {
     }
   };
 
-
-  };
-  return null;
+  return (
+    <div>
+      <button
+        title="Add to Wishlist"
+        onClick={() => handleAddToWishlist(book)}
+        className="p-2 text-2xl hover:text-red-600"
+      >
+        <IoIosHeartEmpty></IoIosHeartEmpty>
+      </button>
+    </div>
+  );
 };
 
 export default AddToWishList;
