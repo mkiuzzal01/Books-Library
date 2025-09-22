@@ -32,7 +32,32 @@ const Book_Card = ({ book }) => {
               <span>
                 <span className="font-bold text-yellow-800">Author: </span>
                 {auth.name}
+              </span>
+              <br />
+              <span>
+                <span className="font-bold text-yellow-700">Birth Year: </span>
+                {auth.birth_year}
+              </span>
+              <br />
+              <span>
+                <span className="font-bold text-yellow-700">Death Year: </span>
+                {auth.death_year}
+              </span>
+            </div>
+          ))}
+        </div>
+        <div>
+          {/* for each topic  */}
+          <span className="font-bold text-yellow-700">Genre:</span>
+          <div className="text-sm">
 
+            {bookshelves.map((genre, idx) => (
+              <span key={idx}>{genre.replace("Browsing:", " || ")}</span>
+            ))}
+          </div>
+        </div>
+        <div className="flex justify-end">
+          <AddToWishList book={book}></AddToWishList>
         </div>
       </div>
     </div>
