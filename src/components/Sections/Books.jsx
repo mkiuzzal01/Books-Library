@@ -16,6 +16,34 @@ const Books = () => {
 
   // get books data from api use by the useQueries
   const [items,forFilter] = useQueries({
+    queries: [
+      //this is for cards
+      {
+        queryKey: ["books", search, select, page],
+        queryFn: async () => {
+          const { data } = await axios.get(
+            `https://gutendex.com/books?page=${page}&search=${search}&topic=${select}`
+          );
+          return data.results;
+        },
+        enabled: !!search || !!select || !!page,
+      },
+      // this is for filtering
+      {
+        queryKey: ["forFilter"],
+        queryFn: async () => {
+          const { data } = await axios.get("https://gutendex.com/books");
+          return data.results;
+        },
+      }
+    ],
+  });
+
+ 
+  //for filtering
+  const filtering = forFilter.data || [];
+  const books = items.data || [];
+
 
   return null;
 };
