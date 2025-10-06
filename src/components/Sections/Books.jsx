@@ -44,8 +44,23 @@ const Books = () => {
   const filtering = forFilter.data || [];
   const books = items.data || [];
 
+  return (
+    <div>
+      <div className="flex flex-col md:flex-row justify-around p-5 gap-4">
+        {/* for searching */}
+        <div>
+          <input
+            type="text"
+            className="border-2 w-full md:w-96 p-2 rounded-lg"
+            placeholder="Search Here"
+            onChange={(event) => setSearch(event.target.value)}
+          />
+        </div>
+        {/* //for select filter */}
 
-  return null;
+      </div>
+    </div>
+  );
 };
 
 export default Books;
