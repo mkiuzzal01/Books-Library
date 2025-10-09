@@ -57,8 +57,22 @@ const Books = () => {
           />
         </div>
         {/* //for select filter */}
-
+        <div>
+          <select
+            value={select}
+            onChange={(event) => setSelect(event.target.value)}
+            className="md:w-96 w-full border-2 p-2 rounded-lg"
+          >
+            <option selected value="">Default</option>
+            {filtering?.map((book) =>
+              book?.bookshelves?.map((genre, idx) => (
+                <option className="text-sm" key={idx}>{genre.replace("Browsing:", "")}</option>
+              ))
+            )}
+          </select>
+        </div>
       </div>
+
     </div>
   );
 };
