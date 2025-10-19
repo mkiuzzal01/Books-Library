@@ -72,6 +72,22 @@ const Books = () => {
           </select>
         </div>
       </div>
+      {/* //for for status */}
+      <div className="flex justify-center">
+        {items.isLoading && <Loading></Loading>}
+        {books.length === 0 && !items.isLoading && <Empty></Empty>}
+      </div>
+      {/* //for each books */}
+      <div>
+        <div className="flex justify-center">
+          {books.isLoading && <Loading></Loading>}
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 m-2">
+          {books.map((book, idx) => (
+            <Book_Card key={idx} book={book}></Book_Card>
+          ))}
+        </div>
+      </div>
 
     </div>
   );
