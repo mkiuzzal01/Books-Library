@@ -88,7 +88,30 @@ const Books = () => {
           ))}
         </div>
       </div>
-
+      {/* for pagination */}
+      <div>
+        <div className="flex justify-center my-10">
+          <button
+            onClick={() => setPage(page - 1)}
+            disabled={page === 1}
+            className="flex items-center py-1 px-6 bg-green-400 mx-2 hover:bg-green-600"
+          >
+            <span>
+              <FaArrowLeftLong></FaArrowLeftLong>
+            </span>
+            <span className="ms-1">Prev</span>{" "}
+          </button>
+          <button
+            onClick={() => setPage(page + 1)}
+            className="flex items-center py-1 px-6 bg-green-400 mx-2 hover:bg-green-600"
+          >
+            <span> Next </span>{" "}
+            <span className="ms-1">
+              <FaArrowRightLong></FaArrowRightLong>
+            </span>
+          </button>
+        </div>
+      </div>
     </div>
   );
 };
