@@ -32,7 +32,33 @@ const WishListedCard = ({ book,handleRemove }) => {
               <span>
                 <span className="font-bold text-yellow-800">Author: </span>
                 {auth.name}
-
+              </span>
+              <br />
+              <span>
+                <span className="font-bold text-yellow-700">Birth Year: </span>
+                {auth.birth_year}
+              </span>
+              <br />
+              <span>
+                <span className="font-bold text-yellow-700">Death Year: </span>
+                {auth.death_year}
+              </span>
+            </div>
+          ))}
+        </div>
+        <div>
+          {/* this is for book tropic */}
+          <span className="font-bold text-yellow-700">Genre:</span>
+          <div className="text-sm">
+            {bookshelves.map((genre, idx) => (
+              <span key={idx}>{genre.replace("Browsing:", " || ")}</span>
+            ))}
+          </div>
+        </div>
+        <div className="flex justify-end pt-5 md:mt-0">
+          <button title="Remove" onClick={() => handleRemove(id)} className="text-2xl px-2 hover:text-yellow-500">
+            <BiSolidLike></BiSolidLike>
+          </button>
         </div>
       </div>
     </div>
