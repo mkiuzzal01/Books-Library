@@ -19,8 +19,25 @@ const Wishlist = () => {
 
 
   return (
-
-  return null;
+    <div className="p-5">
+      {wishListed.length > 0 ? (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          {/* map for all wishListed books */}
+          {wishListed.map((book, idx) => (
+            <WishListedCard
+              book={book}
+              key={idx}
+              handleRemove={handleRemove}
+            ></WishListedCard>
+          ))}
+        </div>
+      ) : (
+        <div className="pt-24">
+          <Empty></Empty>
+        </div>
+      )}
+    </div>
+  );
 };
 
 export default Wishlist;
