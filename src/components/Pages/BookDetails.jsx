@@ -50,7 +50,20 @@ const BookDetails = () => {
             </ul>
           </div>
           <div>
-
+            {/* for is author */}
+            <span className="text-xl font-normal me-4">Author</span>
+            <ul className="list-disc list-inside">
+              {book.authors.map((author) => (
+                <li>{author.name}</li>
+              ))}
+            </ul>
+          </div>
+          <div className="my-1">
+            <p>
+              <span className="text-xl font-normal">Total Download :</span>{" "}
+              {book.download_count}
+            </p>
+          </div>
         </div>
       </div>
     </div>
