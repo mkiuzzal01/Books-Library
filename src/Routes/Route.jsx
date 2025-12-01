@@ -14,7 +14,14 @@ const router = createBrowserRouter([
                 path:'/',
                 element:<Home></Home>
             },
-
+            {
+                path:'/Wishlist',
+                element:<Wishlist></Wishlist>
+            },
+            {
+                path:"/Book_Details/:id",
+                element:<BookDetails></BookDetails>
+            }
         ]
     }
 ])
