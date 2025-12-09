@@ -8,4 +8,11 @@ import { ReactNotifications } from "react-notifications-component";
 
 const queryClient = new QueryClient();
 
-
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <QueryClientProvider client={queryClient}>
+      <ReactNotifications />
+      <RouterProvider router={router}></RouterProvider>
+    </QueryClientProvider>
+  </StrictMode>
+);
