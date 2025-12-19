@@ -5,3 +5,10 @@ Users can browse a comprehensive collection of books, easily finding their favor
 
 ## Features & Functionality:
 1. Book Listing & Browsing.
+2. Real-Time Search.
+3. Filtering.
+4. Save to Wishlist.
+5. Pagination.
+
+## Uses Technology:
+=> HTML,CSS,Tailwind CSS
