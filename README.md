@@ -12,3 +12,10 @@ Users can browse a comprehensive collection of books, easily finding their favor
 
 ## Uses Technology:
 => HTML,CSS,Tailwind CSS
+
+=> JavaScript
+
+=> ReactJs
+
+=> gutendex API
+
