@@ -19,3 +19,8 @@ Users can browse a comprehensive collection of books, easily finding their favor
 
 => gutendex API
 
+## If you run the project on your local machine follow the steps:
+* clone the project from this repository.
+* Open the project on your IDE.
+* use the command on your terminal " npm install ".
+* then use " npm run dev ".
